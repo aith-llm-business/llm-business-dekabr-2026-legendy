@@ -1,0 +1,13 @@
+model,metric,n,missing,p50,p90,p95
+amazon/nova-micro-v1,seconds,50,0,0.6010756499599665,0.7564488600357435,0.9000958749616984
+amazon/nova-micro-v1,input_tokens,50,0,187.0,196.0,198.0
+amazon/nova-micro-v1,output_tokens,50,0,17.0,18.0,19.0
+amazon/nova-micro-v1,total_tokens,50,0,204.5,212.2,215.1
+amazon/nova-lite-v1,seconds,50,0,0.6611958499997854,0.9236790299997665,0.9388726550561841
+amazon/nova-lite-v1,input_tokens,50,0,187.0,196.0,198.0
+amazon/nova-lite-v1,output_tokens,50,0,17.0,18.0,20.0
+amazon/nova-lite-v1,total_tokens,50,0,204.5,213.2,216.1
+openai/gpt-oss-20b,seconds,50,0,0.8998614500160329,1.2318099700147287,1.4253505500557366
+openai/gpt-oss-20b,input_tokens,50,0,213.0,218.1,220.0
+openai/gpt-oss-20b,output_tokens,50,0,91.0,200.1,229.25
+openai/gpt-oss-20b,total_tokens,50,0,294.0,414.3,445.6

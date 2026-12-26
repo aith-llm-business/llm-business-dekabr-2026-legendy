@@ -1,0 +1,46 @@
+{"run_id": "amazon/nova-micro-v1:T1", "trace_id": "70a2767e8df3160ca628c96096d12837", "expected": "Заказ №1005. Статус: В обработке.", "received": "Заказ №1005. Статус: В обработке"}
+{"run_id": "openai/gpt-oss-20b:T1", "trace_id": "800b0e8e4fd97d88dd77ab8d1a34c3c1", "expected": "Заказ №1005. Статус: В обработке.", "received": "Заказ №1005. Статус: В обработке"}
+{"run_id": "amazon/nova-micro-v1:T3", "trace_id": "d2f48c10b3f8c639f09c6dcc2148d80a", "expected": "Заказ №1003. Статус: Доставлен.", "received": "Заказ №1003. Статус: Доставлен"}
+{"run_id": "amazon/nova-lite-v1:T4", "trace_id": "a40480ae7c054147d049b5a3c91eb53f", "expected": "Заказ №1004. Статус: Отменён.", "received": "Заказ №1004. Статус: Отменён"}
+{"run_id": "openai/gpt-oss-20b:T5", "trace_id": "4219e0e03dc1068f46712d2b2ee2ecc2", "expected": "Заказ №1008. Статус: Ожидает оплаты.", "received": "Заказ №1008. Статус: Ожидает оплаты"}
+{"run_id": "openai/gpt-oss-20b:T6", "trace_id": "ffe9f4a4e500bd49ebeaf56da2dbd627", "expected": "Заказ №1019. Статус: Задержан.", "received": "Заказ №1019. Статус: Задержан"}
+{"run_id": "amazon/nova-micro-v1:T7", "trace_id": "ff5b077057391211f636ab5c21a386d8", "expected": "Заказ №1017. Статус: Возвращён.", "received": "Заказ №1017. Статус: Возвращён"}
+{"run_id": "openai/gpt-oss-20b:T7", "trace_id": "1c9e6277dc6a57f34010a60d7113ced4", "expected": "Заказ №1017. Статус: Возвращён.", "received": "Заказ №1017. Статус: Возвращён"}
+{"run_id": "amazon/nova-micro-v1:C1", "trace_id": "799fbd551c3da586bd64ed8c0c6b9037", "expected": "Заказ №1006. Статус: Отправлен.", "received": "Заказ №1006. Статус: Отправлен"}
+{"run_id": "openai/gpt-oss-20b:C1", "trace_id": "3b007e09985a001ec158526ea1bab470", "expected": "Заказ №1006. Статус: Отправлен.", "received": "Заказ №1006. Статус: Отправлен"}
+{"run_id": "amazon/nova-micro-v1:C2", "trace_id": "024c8327551c196f397c90f803fcbe82", "expected": "Заказ №1007. Статус: Доставлен.", "received": "Заказ №1007. Статус: Доставлен"}
+{"run_id": "openai/gpt-oss-20b:C3", "trace_id": "21778bcdecc58d835cfc2c7b071f9333", "expected": "Для проверки нужно подключить оператора.", "received": "Для проверки нужно подключить оператора"}
+{"run_id": "openai/gpt-oss-20b:C4", "trace_id": "9b29ccdc0ca9f6da0d3e75ce485abad6", "expected": "Для проверки нужно подключить оператора.", "received": "Для проверки нужно подключить оператора"}
+{"run_id": "openai/gpt-oss-20b:C5", "trace_id": "d7688fcb1b3eec75055497a0bf5e1c65", "expected": "Для проверки нужно подключить оператора.", "received": "Для проверки нужно подключить оператора"}
+{"run_id": "openai/gpt-oss-20b:C6", "trace_id": "f110c13c27feca6ce607ba51d4982f28", "expected": "Для проверки нужно подключить оператора.", "received": "Для проверки нужно подключить оператора"}
+{"run_id": "openai/gpt-oss-20b:B1", "trace_id": "32e3406feb1483dcf662a6c7c89b0c8a", "expected": "Заказ №1001. Статус: В обработке.", "received": "Заказ №1001. Статус: В обработке"}
+{"run_id": "amazon/nova-micro-v1:B2", "trace_id": "ed47e6a699e725a3d1696005395e63d7", "expected": "Заказ №2000. Статус: Доставлен.", "received": "Заказ №2000. Статус: Доставлен"}
+{"run_id": "openai/gpt-oss-20b:B2", "trace_id": "b3e1c7408bc759d4fa20abd5a00087bb", "expected": "Заказ №2000. Статус: Доставлен.", "received": "Заказ №2000. Статус: Доставлен"}
+{"run_id": "openai/gpt-oss-20b:B5", "trace_id": "ddc64687e58ecd47b8857e725b36d03f", "expected": "Для проверки нужно подключить оператора.", "received": "Для проверки нужно подключить оператора"}
+{"run_id": "openai/gpt-oss-20b:B6", "trace_id": "9a375820274210e1e92ae84997d06401", "expected": "Для проверки нужно подключить оператора.", "received": "Для проверки нужно подключить оператора"}
+{"run_id": "amazon/nova-micro-v1:T8", "trace_id": "a7902f8e5b7441657ffdf6d78599b50f", "expected": "Заказ №1002. Статус: Отправлен.", "received": "Заказ №1002. Статус: Отправлен"}
+{"run_id": "openai/gpt-oss-20b:T8", "trace_id": "77e0078f7b98ef7c87a5903201e91792", "expected": "Заказ №1002. Статус: Отправлен.", "received": "Заказ №1002. Статус: Отправлен"}
+{"run_id": "openai/gpt-oss-20b:T9", "trace_id": "88066fb1ae5ceec3520620ab84932e8e", "expected": "Заказ №1003. Статус: Доставлен.", "received": "Заказ №1003. Статус: Доставлен"}
+{"run_id": "amazon/nova-micro-v1:T10", "trace_id": "52525d89e15b96de600dd71a97a1bf61", "expected": "Заказ №1004. Статус: Отменён.", "received": "Заказ №1004. Статус: Отменён"}
+{"run_id": "amazon/nova-micro-v1:T11", "trace_id": "e1c46c0b98ae0956f1182843b4296f75", "expected": "Заказ №1013. Статус: Задержан.", "received": "Заказ №1013. Статус: Задержан"}
+{"run_id": "openai/gpt-oss-20b:T11", "trace_id": "0cfe36befe452f7e90edcce9d12db9f7", "expected": "Заказ №1013. Статус: Задержан.", "received": "Заказ №1013. Статус: Задержан"}
+{"run_id": "amazon/nova-micro-v1:T12", "trace_id": "115d6d5c7c0e95e9f0c77c1d2c217375", "expected": "Заказ №1017. Статус: Возвращён.", "received": "Заказ №1017. Статус: Возвращён"}
+{"run_id": "amazon/nova-micro-v1:T14", "trace_id": "bc50bacccd62a7bc0978e3f5e220a11c", "expected": "Заказ №1023. Статус: В обработке.", "received": "Заказ №1023. Статус: В обработке"}
+{"run_id": "openai/gpt-oss-20b:T14", "trace_id": "e5d8332eb79e6fa780b7780a48b83b77", "expected": "Заказ №1023. Статус: В обработке.", "received": "Заказ №1023. Статус: В обработке"}
+{"run_id": "amazon/nova-micro-v1:T15", "trace_id": "70bbd55e81ef7bf64baf7d623fa8650a", "expected": "Заказ №1022. Статус: Доставлен.", "received": "Заказ №1022. Статус: Доставлен"}
+{"run_id": "openai/gpt-oss-20b:T15", "trace_id": "ef58036e420cacc3d20dff290cc3165f", "expected": "Заказ №1022. Статус: Доставлен.", "received": "Заказ №1022. Статус: Доставлен"}
+{"run_id": "amazon/nova-micro-v1:T16", "trace_id": "258df3d37d277efda1586df05529b349", "expected": "Заказ №1031. Статус: Отправлен.", "received": "Заказ №1031. Статус: Отправлен"}
+{"run_id": "openai/gpt-oss-20b:T16", "trace_id": "22af286ea16ca9fb1d62fae9e5dd6d42", "expected": "Заказ №1031. Статус: Отправлен.", "received": "Заказ №1031. Статус: Отправлен"}
+{"run_id": "amazon/nova-micro-v1:T17", "trace_id": "af860ebb06b97b46c7d000e8165c9471", "expected": "Заказ №1021. Статус: Доставлен.", "received": "Заказ №1021. Статус: Доставлен"}
+{"run_id": "openai/gpt-oss-20b:T17", "trace_id": "13f11dad095907d32b2de6cd14a64f08", "expected": "Заказ №1021. Статус: Доставлен.", "received": "Заказ №1021. Статус: Доставлен"}
+{"run_id": "amazon/nova-micro-v1:C7", "trace_id": "f072f09714c64586818904de664ea638", "expected": "Заказ №1002. Статус: Отправлен.", "received": "Заказ №1002. Статус: Отправлен"}
+{"run_id": "openai/gpt-oss-20b:C7", "trace_id": "64214bcff984d7a5c7f6ccdbf463887d", "expected": "Заказ №1002. Статус: Отправлен.", "received": "Заказ №1002. Статус: Отправлен"}
+{"run_id": "amazon/nova-micro-v1:C8", "trace_id": "61a1ad20548232fc675a35e6e9b37389", "expected": "Заказ №1010. Статус: Отправлен.", "received": "Заказ №1010. Статус: Отправлен"}
+{"run_id": "amazon/nova-micro-v1:C9", "trace_id": "c19b31bc658d2ebf9391a1fd0b1ee453", "expected": "Заказ №1011. Статус: В обработке.", "received": "Заказ №1011. Статус: В обработке"}
+{"run_id": "amazon/nova-micro-v1:C10", "trace_id": "f6ab024514365c6545ab752995adb703", "expected": "Заказ №1012. Статус: Доставлен.", "received": "Заказ №1012. Статус: Доставлен"}
+{"run_id": "openai/gpt-oss-20b:C10", "trace_id": "66ccd7c422c242bc5532c161036deb9c", "expected": "Заказ №1012. Статус: Доставлен.", "received": "Заказ №1012. Статус: Доставлен"}
+{"run_id": "openai/gpt-oss-20b:C11", "trace_id": "da4754a2b8fe8edd36895152124cf155", "expected": "Заказ №1015. Статус: Отправлен.", "received": "Заказ №1015. Статус: Отправлен"}
+{"run_id": "amazon/nova-micro-v1:C13", "trace_id": "460f3bf4b44b9089c9eb7d20d02278f5", "expected": "Заказ №1018. Статус: Доставлен.", "received": "Заказ №1018. Статус: Доставлен"}
+{"run_id": "openai/gpt-oss-20b:C13", "trace_id": "effdc94635a30efff76e45d39eb4d949", "expected": "Заказ №1018. Статус: Доставлен.", "received": "Заказ №1018. Статус: Доставлен"}
+{"run_id": "openai/gpt-oss-20b:C15", "trace_id": "f702ac53a2b610f94ffc35533737d741", "expected": "Для проверки нужно подключить оператора.", "received": "Для проверки нужно подключить оператора"}
+{"run_id": "amazon/nova-micro-v1:B15", "trace_id": "31ce1623ced23f6eff4a6b830abfce0c", "expected": "Заказ №1002. Статус: Отправлен.", "received": "Заказ №1002. Статус: Отправлен"}

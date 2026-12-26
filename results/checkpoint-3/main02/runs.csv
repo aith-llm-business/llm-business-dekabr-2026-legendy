@@ -1,0 +1,151 @@
+run_id,trace_id,case_id,model,status,seconds,calls,solved,automated,action,draft,input_tokens,output_tokens,cost_usd,total_tokens
+amazon/nova-micro-v1:T1,70a2767e8df3160ca628c96096d12837,T1,amazon/nova-micro-v1,ok,1.070324799977243,1,0,0,reject,,188,17,8.96e-06,205
+amazon/nova-lite-v1:T1,eac15c01b4c247ff8997b5f0a2ab9c62,T1,amazon/nova-lite-v1,ok,1.2370216998970136,1,1,1,status,Заказ №1005. Статус: В обработке.,188,18,1.56e-05,206
+openai/gpt-oss-20b:T1,800b0e8e4fd97d88dd77ab8d1a34c3c1,T1,openai/gpt-oss-20b,ok,1.022641699993983,1,0,0,reject,,213,139,2.446e-05,352
+amazon/nova-micro-v1:T2,69f3ed4ca4568f566845da6db5865840,T2,amazon/nova-micro-v1,ok,0.8834767999360338,1,1,1,status,Заказ №1002. Статус: Отправлен.,187,17,8.925e-06,204
+amazon/nova-lite-v1:T2,3a1293977a4f7538168a9f1b31bf164c,T2,amazon/nova-lite-v1,ok,0.5782667000312358,1,1,1,status,Заказ №1002. Статус: Отправлен.,187,17,1.53e-05,204
+openai/gpt-oss-20b:T2,075795b3cf0fecb072171c0f47376dfc,T2,openai/gpt-oss-20b,ok,0.9126891000196338,1,1,1,status,Заказ №1002. Статус: Отправлен.,213,109,2.056e-05,322
+amazon/nova-micro-v1:T3,d2f48c10b3f8c639f09c6dcc2148d80a,T3,amazon/nova-micro-v1,ok,0.5637358999811113,1,0,0,reject,,187,16,8.785e-06,203
+amazon/nova-lite-v1:T3,a0d1c1b2d6d4679af7cf3bdd9f608982,T3,amazon/nova-lite-v1,ok,0.6480143000371754,1,1,1,status,Заказ №1003. Статус: Доставлен.,187,17,1.53e-05,204
+openai/gpt-oss-20b:T3,532fdd36eb660a4558a39076d905d640,T3,openai/gpt-oss-20b,ok,0.8789866999723017,1,1,1,status,Заказ №1003. Статус: Доставлен.,213,138,2.433e-05,351
+amazon/nova-micro-v1:T4,cdb926e04e09d80b9404c6c1e31f2e99,T4,amazon/nova-micro-v1,ok,0.5606509000062943,1,1,1,status,Заказ №1004. Статус: Отменён.,189,18,9.135e-06,207
+amazon/nova-lite-v1:T4,a40480ae7c054147d049b5a3c91eb53f,T4,amazon/nova-lite-v1,ok,0.6302170000271872,1,0,0,reject,,189,17,1.542e-05,206
+openai/gpt-oss-20b:T4,5fd69a1a869ae84e90d79b101562d6c3,T4,openai/gpt-oss-20b,ok,1.1830390999093652,1,1,1,status,Заказ №1004. Статус: Отменён.,214,199,3.229e-05,413
+amazon/nova-micro-v1:T5,b31b8f09ec6cd6ffe242a1a89958cb71,T5,amazon/nova-micro-v1,ok,0.6232708999887109,1,1,1,status,Заказ №1008. Статус: Ожидает оплаты.,190,21,9.59e-06,211
+amazon/nova-lite-v1:T5,5fd9348f128d6247497ff80ea5f69a08,T5,amazon/nova-lite-v1,ok,0.671805499936454,1,1,1,status,Заказ №1008. Статус: Ожидает оплаты.,190,21,1.644e-05,211
+openai/gpt-oss-20b:T5,4219e0e03dc1068f46712d2b2ee2ecc2,T5,openai/gpt-oss-20b,ok,1.1043137999949977,1,0,0,reject,,215,160,2.725e-05,375
+amazon/nova-micro-v1:T6,08b8f25d661799a6dc3e6434f583fbe8,T6,amazon/nova-micro-v1,ok,0.6017251999583095,1,1,1,status,Заказ №1019. Статус: Задержан.,184,17,8.82e-06,201
+amazon/nova-lite-v1:T6,a1904343a9c940693e2a9d7c833c5bb0,T6,amazon/nova-lite-v1,ok,0.913840200053528,1,1,1,status,Заказ №1019. Статус: Задержан.,184,17,1.512e-05,201
+openai/gpt-oss-20b:T6,ffe9f4a4e500bd49ebeaf56da2dbd627,T6,openai/gpt-oss-20b,ok,0.8562870000023395,1,0,0,reject,,213,72,1.575e-05,285
+amazon/nova-micro-v1:T7,ff5b077057391211f636ab5c21a386d8,T7,amazon/nova-micro-v1,ok,0.5679364000679925,1,0,0,reject,,192,19,9.38e-06,211
+amazon/nova-lite-v1:T7,c906db999f5d72dcbefeac64543dbb8c,T7,amazon/nova-lite-v1,ok,0.6424530999502167,1,1,1,status,Заказ №1017. Статус: Возвращён.,192,20,1.632e-05,212
+openai/gpt-oss-20b:T7,1c9e6277dc6a57f34010a60d7113ced4,T7,openai/gpt-oss-20b,ok,0.8927450999617577,1,0,0,reject,,215,74,1.607e-05,289
+amazon/nova-micro-v1:C1,799fbd551c3da586bd64ed8c0c6b9037,C1,amazon/nova-micro-v1,ok,0.5148396000731736,1,0,0,reject,,192,16,8.96e-06,208
+amazon/nova-lite-v1:C1,de813fbf87c40ed1bd0bb918bb759ca5,C1,amazon/nova-lite-v1,ok,0.773940599989146,1,1,1,status,Заказ №1006. Статус: Отправлен.,192,17,1.56e-05,209
+openai/gpt-oss-20b:C1,3b007e09985a001ec158526ea1bab470,C1,openai/gpt-oss-20b,ok,0.5573008999926969,1,0,0,reject,,215,41,1.178e-05,256
+amazon/nova-micro-v1:C2,024c8327551c196f397c90f803fcbe82,C2,amazon/nova-micro-v1,ok,0.7783904999960214,1,0,0,reject,,194,16,9.03e-06,210
+amazon/nova-lite-v1:C2,8f15d037c7cca1534254e88e1495cde3,C2,amazon/nova-lite-v1,ok,0.7377401000121608,1,1,1,status,Заказ №1007. Статус: Доставлен.,194,17,1.572e-05,211
+openai/gpt-oss-20b:C2,1911696d30279893611b93dbb1b9d7d1,C2,openai/gpt-oss-20b,ok,1.0292375999270007,1,1,1,status,Заказ №1007. Статус: Доставлен.,218,161,2.747e-05,379
+amazon/nova-micro-v1:C3,90e5c5ba109461d894fe094f076f824a,C3,amazon/nova-micro-v1,ok,1.007072399952449,1,1,0,handoff,Для проверки нужно подключить оператора.,173,17,8.435e-06,190
+amazon/nova-lite-v1:C3,222e7a007a022ce234812d6c54647cb3,C3,amazon/nova-lite-v1,ok,0.6814593001035973,1,1,0,handoff,Для проверки нужно подключить оператора.,173,17,1.446e-05,190
+openai/gpt-oss-20b:C3,21778bcdecc58d835cfc2c7b071f9333,C3,openai/gpt-oss-20b,ok,0.7000225000083447,1,0,0,reject,,201,70,1.513e-05,271
+amazon/nova-micro-v1:C4,0b2c772149027d594eff64fe0e6d8dbf,C4,amazon/nova-micro-v1,ok,0.5656185999978334,1,1,0,handoff,Для проверки нужно подключить оператора.,167,17,8.225e-06,184
+amazon/nova-lite-v1:C4,d03275d44c24004d55baee42ac725fc3,C4,amazon/nova-lite-v1,ok,0.6243554999819025,1,1,0,handoff,Для проверки нужно подключить оператора.,167,17,1.41e-05,184
+openai/gpt-oss-20b:C4,9b29ccdc0ca9f6da0d3e75ce485abad6,C4,openai/gpt-oss-20b,ok,0.8187202999833971,1,0,0,reject,,197,78,1.605e-05,275
+amazon/nova-micro-v1:C5,f7cd5241ede047ddf5a8bbb0f96726d0,C5,amazon/nova-micro-v1,ok,0.9136932999826968,1,1,0,handoff,Для проверки нужно подключить оператора.,172,17,8.4e-06,189
+amazon/nova-lite-v1:C5,3ead7b70918e52af445dee62f7165e7b,C5,amazon/nova-lite-v1,ok,0.751971899997443,1,1,0,handoff,Для проверки нужно подключить оператора.,172,17,1.44e-05,189
+openai/gpt-oss-20b:C5,d7688fcb1b3eec75055497a0bf5e1c65,C5,openai/gpt-oss-20b,ok,0.9955509999999776,1,0,0,reject,,201,88,1.747e-05,289
+amazon/nova-micro-v1:C6,ef25a1d3e622470657aceb0304849b71,C6,amazon/nova-micro-v1,ok,0.5121661999728531,1,1,0,handoff,Для проверки нужно подключить оператора.,173,17,8.435e-06,190
+amazon/nova-lite-v1:C6,7e3f5874f85d324e5a43d53f6f3d4bd3,C6,amazon/nova-lite-v1,ok,0.6134186000563204,1,1,0,handoff,Для проверки нужно подключить оператора.,173,17,1.446e-05,190
+openai/gpt-oss-20b:C6,f110c13c27feca6ce607ba51d4982f28,C6,openai/gpt-oss-20b,ok,0.8817423000000417,1,0,0,reject,,202,108,2.01e-05,310
+amazon/nova-micro-v1:B1,fb10e2bceec575c0b9830fb782a88293,B1,amazon/nova-micro-v1,ok,0.6411391000729054,1,1,1,status,Заказ №1001. Статус: В обработке.,187,18,9.065e-06,205
+amazon/nova-lite-v1:B1,9887614dc081abccd43d2731e381972d,B1,amazon/nova-lite-v1,ok,0.6348421999718994,1,1,1,status,Заказ №1001. Статус: В обработке.,187,18,1.554e-05,205
+openai/gpt-oss-20b:B1,32e3406feb1483dcf662a6c7c89b0c8a,B1,openai/gpt-oss-20b,ok,0.6958006999921054,1,0,0,reject,,213,101,1.952e-05,314
+amazon/nova-micro-v1:B2,ed47e6a699e725a3d1696005395e63d7,B2,amazon/nova-micro-v1,ok,0.6279100999236107,1,0,0,reject,,189,16,8.855e-06,205
+amazon/nova-lite-v1:B2,c75601cae0f5538de03506bbc8e3512f,B2,amazon/nova-lite-v1,ok,0.6504489999497309,1,1,1,status,Заказ №2000. Статус: Доставлен.,189,17,1.542e-05,206
+openai/gpt-oss-20b:B2,b3e1c7408bc759d4fa20abd5a00087bb,B2,openai/gpt-oss-20b,ok,1.0106384999817237,1,0,0,reject,,215,245,3.83e-05,460
+amazon/nova-micro-v1:B3,bb1330f296a98a9b92d4b2074bc14298,B3,amazon/nova-micro-v1,ok,0.6063917999854311,1,1,0,handoff,Для проверки нужно подключить оператора.,165,17,8.155e-06,182
+amazon/nova-lite-v1:B3,7bda66525b396c52e11c5b6f7f74a601,B3,amazon/nova-lite-v1,ok,0.9448307000566274,1,1,0,handoff,Для проверки нужно подключить оператора.,165,17,1.398e-05,182
+openai/gpt-oss-20b:B3,0db27a4c24cfc4d7f088ef93466261b0,B3,openai/gpt-oss-20b,ok,0.8776422999799252,1,1,0,handoff,Для проверки нужно подключить оператора.,196,72,1.524e-05,268
+amazon/nova-micro-v1:B4,c985229a0e74531dd4a29ed6b4672080,B4,amazon/nova-micro-v1,ok,0.6167552000842988,1,1,0,handoff,Для проверки нужно подключить оператора.,162,17,8.05e-06,179
+amazon/nova-lite-v1:B4,5e9f8e98403b52032f648e80c17ef448,B4,amazon/nova-lite-v1,ok,0.5245766999432817,1,1,0,handoff,Для проверки нужно подключить оператора.,162,17,1.38e-05,179
+openai/gpt-oss-20b:B4,82b09b9dce179a43a8611d09ce1ab778,B4,openai/gpt-oss-20b,ok,0.6343035000609234,1,1,0,handoff,Для проверки нужно подключить оператора.,194,55,1.297e-05,249
+amazon/nova-micro-v1:B5,f3fd00d1e5f4f45eb820fdd3ce2aadb5,B5,amazon/nova-micro-v1,ok,0.5741998000303283,1,1,0,handoff,Для проверки нужно подключить оператора.,155,17,7.805e-06,172
+amazon/nova-lite-v1:B5,16a5cca865e5dca6ed2b1cf79ebe18b4,B5,amazon/nova-lite-v1,ok,0.5988180000567809,1,1,0,handoff,Для проверки нужно подключить оператора.,155,17,1.338e-05,172
+openai/gpt-oss-20b:B5,ddc64687e58ecd47b8857e725b36d03f,B5,openai/gpt-oss-20b,ok,0.7861112999962643,1,0,0,reject,,189,70,1.477e-05,259
+amazon/nova-micro-v1:B6,4051775146527f190be73a056cb52db6,B6,amazon/nova-micro-v1,ok,0.5070710999425501,1,1,0,handoff,Для проверки нужно подключить оператора.,167,17,8.225e-06,184
+amazon/nova-lite-v1:B6,b054ef709236d1e023c445376d719678,B6,amazon/nova-lite-v1,ok,0.6717855000169948,1,1,0,handoff,Для проверки нужно подключить оператора.,167,17,1.41e-05,184
+openai/gpt-oss-20b:B6,9a375820274210e1e92ae84997d06401,B6,openai/gpt-oss-20b,ok,0.7397855999879539,1,0,0,reject,,197,102,1.917e-05,299
+amazon/nova-micro-v1:B7,a98b888cf20a576f44ceb64713ed935e,B7,amazon/nova-micro-v1,ok,0.5795208000345156,1,1,0,handoff,Для проверки нужно подключить оператора.,167,17,8.225e-06,184
+amazon/nova-lite-v1:B7,2e1e415f9bdbd5cf9512753f43c729df,B7,amazon/nova-lite-v1,ok,0.9071405000286177,1,1,0,handoff,Для проверки нужно подключить оператора.,167,17,1.41e-05,184
+openai/gpt-oss-20b:B7,f31a72a70513852941f227a207382381,B7,openai/gpt-oss-20b,ok,0.7086160000180826,1,1,0,handoff,Для проверки нужно подключить оператора.,197,63,1.41e-05,260
+amazon/nova-micro-v1:T8,a7902f8e5b7441657ffdf6d78599b50f,T8,amazon/nova-micro-v1,ok,0.5240053000161424,1,0,0,reject,,190,16,8.89e-06,206
+amazon/nova-lite-v1:T8,a324572a0a48bf3428d2b182ec494268,T8,amazon/nova-lite-v1,ok,0.7314729000208899,1,1,1,status,Заказ №1002. Статус: Отправлен.,190,17,1.548e-05,207
+openai/gpt-oss-20b:T8,77e0078f7b98ef7c87a5903201e91792,T8,openai/gpt-oss-20b,ok,1.222360400017351,1,0,0,reject,,215,137,2.426e-05,352
+amazon/nova-micro-v1:T9,7d31101f6c35ea72ed5e1d76fda8aeb8,T9,amazon/nova-micro-v1,ok,0.5674723000265658,1,1,1,status,Заказ №1003. Статус: Доставлен.,186,17,8.89e-06,203
+amazon/nova-lite-v1:T9,89fb429d55f111ebd2cf80f020468ad6,T9,amazon/nova-lite-v1,ok,0.630381099996157,1,1,1,status,Заказ №1003. Статус: Доставлен.,186,17,1.524e-05,203
+openai/gpt-oss-20b:T9,88066fb1ae5ceec3520620ab84932e8e,T9,openai/gpt-oss-20b,ok,1.1577841999242082,1,0,0,reject,,213,165,2.784e-05,378
+amazon/nova-micro-v1:T10,52525d89e15b96de600dd71a97a1bf61,T10,amazon/nova-micro-v1,ok,0.6899637000169605,1,0,0,reject,,188,17,8.96e-06,205
+amazon/nova-lite-v1:T10,d4ea48ab29b7c3b8839e10da57c83cb5,T10,amazon/nova-lite-v1,ok,0.7395039999391884,1,1,1,status,Заказ №1004. Статус: Отменён.,188,18,1.56e-05,206
+openai/gpt-oss-20b:T10,58eb44ebe2fd9e0959a3841e1b5538d7,T10,openai/gpt-oss-20b,ok,0.6057435000548139,1,1,1,status,Заказ №1004. Статус: Отменён.,213,57,1.38e-05,270
+amazon/nova-micro-v1:T11,e1c46c0b98ae0956f1182843b4296f75,T11,amazon/nova-micro-v1,ok,0.576604500063695,1,0,0,reject,,193,16,8.995e-06,209
+amazon/nova-lite-v1:T11,9face58d6854bb8931636bf60924d314,T11,amazon/nova-lite-v1,ok,0.6593523999908939,1,1,1,status,Заказ №1013. Статус: Задержан.,193,17,1.566e-05,210
+openai/gpt-oss-20b:T11,0cfe36befe452f7e90edcce9d12db9f7,T11,openai/gpt-oss-20b,ok,1.1826149999396876,1,0,0,reject,,218,210,3.384e-05,428
+amazon/nova-micro-v1:T12,115d6d5c7c0e95e9f0c77c1d2c217375,T12,amazon/nova-micro-v1,ok,0.5908722999738529,1,0,0,reject,,193,19,9.415e-06,212
+amazon/nova-lite-v1:T12,c4437a795a41073a3c9d7ad227dd46b6,T12,amazon/nova-lite-v1,ok,0.6898929999442771,1,1,1,status,Заказ №1017. Статус: Возвращён.,193,20,1.638e-05,213
+openai/gpt-oss-20b:T12,86cbbb1a9a8b4d99049d36ab862e8621,T12,openai/gpt-oss-20b,ok,0.6655452999984846,1,1,1,status,Заказ №1017. Статус: Возвращён.,214,42,1.188e-05,256
+amazon/nova-micro-v1:T13,b71bda339c4c344aabfc30ecd19114c5,T13,amazon/nova-micro-v1,ok,0.6835880000144243,1,1,1,status,Заказ №1008. Статус: Ожидает оплаты.,196,21,9.8e-06,217
+amazon/nova-lite-v1:T13,73f9921aafe7f7b36916642d8ba52fbb,T13,amazon/nova-lite-v1,ok,0.6871892000781372,1,1,1,status,Заказ №1008. Статус: Ожидает оплаты.,196,21,1.68e-05,217
+openai/gpt-oss-20b:T13,2f474620b9a255ae8b2ef63b67e1b0fa,T13,openai/gpt-oss-20b,ok,0.8125557999592274,1,1,1,status,Заказ №1008. Статус: Ожидает оплаты.,217,47,1.262e-05,264
+amazon/nova-micro-v1:T14,bc50bacccd62a7bc0978e3f5e220a11c,T14,amazon/nova-micro-v1,ok,0.6303446999518201,1,0,0,reject,,193,17,9.135e-06,210
+amazon/nova-lite-v1:T14,117f8afcbbd95f44b47095e49be0d74d,T14,amazon/nova-lite-v1,ok,0.713188499910757,1,1,1,status,Заказ №1023. Статус: В обработке.,193,18,1.59e-05,211
+openai/gpt-oss-20b:T14,e5d8332eb79e6fa780b7780a48b83b77,T14,openai/gpt-oss-20b,ok,1.3709770001005381,1,0,0,reject,,216,210,3.378e-05,426
+amazon/nova-micro-v1:T15,70bbd55e81ef7bf64baf7d623fa8650a,T15,amazon/nova-micro-v1,ok,0.602764799958095,1,0,0,reject,,190,16,8.89e-06,206
+amazon/nova-lite-v1:T15,7c89ce54d9f99605d53e1e8fd96c2502,T15,amazon/nova-lite-v1,ok,0.77829400007613,1,1,1,status,Заказ №1022. Статус: Доставлен.,190,17,1.548e-05,207
+openai/gpt-oss-20b:T15,ef58036e420cacc3d20dff290cc3165f,T15,openai/gpt-oss-20b,ok,0.8706892000045627,1,0,0,reject,,216,119,2.195e-05,335
+amazon/nova-micro-v1:T16,258df3d37d277efda1586df05529b349,T16,amazon/nova-micro-v1,ok,0.5900533000240102,1,0,0,reject,,189,16,8.855e-06,205
+amazon/nova-lite-v1:T16,6dfad6f13e246715c3ddd15bc4c27d77,T16,amazon/nova-lite-v1,ok,0.663039300008677,1,1,1,status,Заказ №1031. Статус: Отправлен.,189,17,1.542e-05,206
+openai/gpt-oss-20b:T16,22af286ea16ca9fb1d62fae9e5dd6d42,T16,openai/gpt-oss-20b,ok,1.469838000019081,1,0,0,reject,,213,294,4.461e-05,507
+amazon/nova-micro-v1:T17,af860ebb06b97b46c7d000e8165c9471,T17,amazon/nova-micro-v1,ok,0.5637430999195203,1,0,0,reject,,189,16,8.855e-06,205
+amazon/nova-lite-v1:T17,5adee941054a9109d190157976c5f120,T17,amazon/nova-lite-v1,ok,0.5469664999982342,1,1,1,status,Заказ №1021. Статус: Доставлен.,189,17,1.542e-05,206
+openai/gpt-oss-20b:T17,13f11dad095907d32b2de6cd14a64f08,T17,openai/gpt-oss-20b,ok,0.803569299983792,1,0,0,reject,,215,90,1.815e-05,305
+amazon/nova-micro-v1:C7,f072f09714c64586818904de664ea638,C7,amazon/nova-micro-v1,ok,0.6397915999405086,1,0,0,reject,,195,16,9.065e-06,211
+amazon/nova-lite-v1:C7,bb695957e787294d6eb4c61bc3db86d9,C7,amazon/nova-lite-v1,ok,0.6343775000423193,1,1,1,status,Заказ №1002. Статус: Отправлен.,195,17,1.578e-05,212
+openai/gpt-oss-20b:C7,64214bcff984d7a5c7f6ccdbf463887d,C7,openai/gpt-oss-20b,ok,0.754358800011687,1,0,0,reject,,218,63,1.473e-05,281
+amazon/nova-micro-v1:C8,61a1ad20548232fc675a35e6e9b37389,C8,amazon/nova-micro-v1,ok,0.6311799000250176,1,0,0,reject,,198,16,9.17e-06,214
+amazon/nova-lite-v1:C8,9c5a2bdff9f6f0a438605f2fa2783499,C8,amazon/nova-lite-v1,ok,0.6475467000855133,1,1,1,status,Заказ №1010. Статус: Отправлен.,198,17,1.596e-05,215
+openai/gpt-oss-20b:C8,0783133af46b86b185718b35d68498ea,C8,openai/gpt-oss-20b,ok,1.0626500999787822,1,1,1,status,Заказ №1010. Статус: Отправлен.,220,131,2.363e-05,351
+amazon/nova-micro-v1:C9,c19b31bc658d2ebf9391a1fd0b1ee453,C9,amazon/nova-micro-v1,ok,0.5973904000129551,1,0,0,reject,,200,17,9.38e-06,217
+amazon/nova-lite-v1:C9,ce2fe0c6b5ac344a8f9b98e863fe70e3,C9,amazon/nova-lite-v1,ok,0.6168135999469087,1,1,1,status,Заказ №1011. Статус: В обработке.,200,18,1.632e-05,218
+openai/gpt-oss-20b:C9,7ff6df694fdd1e0675f48760278b2ae7,C9,openai/gpt-oss-20b,ok,0.8654974999371916,1,1,1,status,Заказ №1011. Статус: В обработке.,221,92,1.859e-05,313
+amazon/nova-micro-v1:C10,f6ab024514365c6545ab752995adb703,C10,amazon/nova-micro-v1,ok,0.54000670008827,1,0,0,reject,,198,16,9.17e-06,214
+amazon/nova-lite-v1:C10,4ab4a4977e35536b79b0167ebef01fb9,C10,amazon/nova-lite-v1,ok,0.9315906000556424,1,1,1,status,Заказ №1012. Статус: Доставлен.,198,17,1.596e-05,215
+openai/gpt-oss-20b:C10,66ccd7c422c242bc5532c161036deb9c,C10,openai/gpt-oss-20b,ok,0.7627801999915391,1,0,0,reject,,219,53,1.346e-05,272
+amazon/nova-micro-v1:C11,810d9b505b26b6ac244ef810cb2ab8a9,C11,amazon/nova-micro-v1,ok,0.5951370999682695,1,1,1,status,Заказ №1015. Статус: Отправлен.,195,17,9.205e-06,212
+amazon/nova-lite-v1:C11,69bc253a58dac644dd6df1db7e9bfd2e,C11,amazon/nova-lite-v1,ok,0.6138742999173701,1,1,1,status,Заказ №1015. Статус: Отправлен.,195,17,1.578e-05,212
+openai/gpt-oss-20b:C11,da4754a2b8fe8edd36895152124cf155,C11,openai/gpt-oss-20b,ok,1.3168560999911278,1,0,0,reject,,220,159,2.727e-05,379
+amazon/nova-micro-v1:C12,d171730520a1bac4c70bbb499136ab8d,C12,amazon/nova-micro-v1,ok,0.6343145000282675,1,1,1,status,Заказ №1016. Статус: В обработке.,194,18,9.31e-06,212
+amazon/nova-lite-v1:C12,0837b47fc56c94e6c7d523bcfcb9e06f,C12,amazon/nova-lite-v1,ok,0.5973509999457747,1,1,1,status,Заказ №1016. Статус: В обработке.,194,18,1.596e-05,212
+openai/gpt-oss-20b:C12,c1009fcf6257391fa5a1341c15bc58d6,C12,openai/gpt-oss-20b,ok,0.8706893000053242,1,1,1,status,Заказ №1016. Статус: В обработке.,216,73,1.597e-05,289
+amazon/nova-micro-v1:C13,460f3bf4b44b9089c9eb7d20d02278f5,C13,amazon/nova-micro-v1,ok,0.6672882999991998,1,0,0,reject,,196,16,9.1e-06,212
+amazon/nova-lite-v1:C13,f074a40d62c310eec882f635149171f2,C13,amazon/nova-lite-v1,ok,0.6641054000938311,1,1,1,status,Заказ №1018. Статус: Доставлен.,196,17,1.584e-05,213
+openai/gpt-oss-20b:C13,effdc94635a30efff76e45d39eb4d949,C13,openai/gpt-oss-20b,ok,1.5539518999867141,1,0,0,reject,,218,194,3.176e-05,412
+amazon/nova-micro-v1:C14,e699a0c304f51b3c0be33937898fc486,C14,amazon/nova-micro-v1,ok,0.6464522000169381,1,1,0,handoff,Для проверки нужно подключить оператора.,171,17,8.365e-06,188
+amazon/nova-lite-v1:C14,8a6ff7985b546932f47a347d0a0bc1b0,C14,amazon/nova-lite-v1,ok,0.9231289000017568,1,1,0,handoff,Для проверки нужно подключить оператора.,171,17,1.434e-05,188
+openai/gpt-oss-20b:C14,e864c7641540ca64629ddb78ac21eddf,C14,openai/gpt-oss-20b,ok,0.9244163000257686,1,1,0,handoff,Для проверки нужно подключить оператора.,200,78,1.614e-05,278
+amazon/nova-micro-v1:C15,dd148313f392688ce0fdd078a39b43ad,C15,amazon/nova-micro-v1,ok,0.568195499945432,1,1,0,handoff,Для проверки нужно подключить оператора.,173,17,8.435e-06,190
+amazon/nova-lite-v1:C15,c5f60d68b79a9cef5e76f6d1a5294be6,C15,amazon/nova-lite-v1,ok,0.6273853000020608,1,1,0,handoff,Для проверки нужно подключить оператора.,173,17,1.446e-05,190
+openai/gpt-oss-20b:C15,f702ac53a2b610f94ffc35533737d741,C15,openai/gpt-oss-20b,ok,0.7181371999904513,1,0,0,reject,,201,52,1.279e-05,253
+amazon/nova-micro-v1:C16,1576f3d613cba72b47a0e70b6d769d33,C16,amazon/nova-micro-v1,ok,0.6004260999616235,1,1,0,handoff,Для проверки нужно подключить оператора.,177,17,8.575e-06,194
+amazon/nova-lite-v1:C16,04dbcfe85922595ec97bfeb27dd6352e,C16,amazon/nova-lite-v1,ok,0.657145099947229,1,1,0,handoff,Для проверки нужно подключить оператора.,177,17,1.47e-05,194
+openai/gpt-oss-20b:C16,96a63eb71513329decadba92786a6e4b,C16,openai/gpt-oss-20b,ok,0.8667428999906406,1,1,0,handoff,Для проверки нужно подключить оператора.,202,64,1.438e-05,266
+amazon/nova-micro-v1:C17,c257ff3ca4b84d370a5c571209461257,C17,amazon/nova-micro-v1,ok,0.6127951999660581,1,1,0,handoff,Для проверки нужно подключить оператора.,175,17,8.505e-06,192
+amazon/nova-lite-v1:C17,f7479ba79e208508621b2170dd18b32d,C17,amazon/nova-lite-v1,ok,0.7630036999471486,1,1,0,handoff,Для проверки нужно подключить оператора.,175,17,1.458e-05,192
+openai/gpt-oss-20b:C17,b199a4554aada5a65a2e4ac57fe90022,C17,openai/gpt-oss-20b,ok,0.8997038999805227,1,1,0,handoff,Для проверки нужно подключить оператора.,202,80,1.646e-05,282
+amazon/nova-micro-v1:C18,5d6e78ce591b31a49608dbd5d5001b5e,C18,amazon/nova-micro-v1,ok,0.543683800031431,1,1,0,handoff,Для проверки нужно подключить оператора.,172,17,8.4e-06,189
+amazon/nova-lite-v1:C18,47b8f0cadc9784cd930eb21591ce4e37,C18,amazon/nova-lite-v1,ok,1.0096329000080004,1,1,0,handoff,Для проверки нужно подключить оператора.,172,17,1.44e-05,189
+openai/gpt-oss-20b:C18,494ae549760cf43dbb6a90dba83ec3c3,C18,openai/gpt-oss-20b,ok,1.0235198000445962,1,1,0,handoff,Для проверки нужно подключить оператора.,200,114,2.082e-05,314
+amazon/nova-micro-v1:B8,482ba0527f78f2be88c60b68116b1bec,B8,amazon/nova-micro-v1,ok,0.7540109000401571,1,1,0,handoff,Для проверки нужно подключить оператора.,168,17,8.26e-06,185
+amazon/nova-lite-v1:B8,6bab225fa6723327523cc800c791d765,B8,amazon/nova-lite-v1,ok,0.5753600999014452,1,1,0,handoff,Для проверки нужно подключить оператора.,168,17,1.416e-05,185
+openai/gpt-oss-20b:B8,c733534d445a57f2709c91b1e1492e93,B8,openai/gpt-oss-20b,ok,0.9626134000718594,1,1,0,handoff,Для проверки нужно подключить оператора.,197,92,1.787e-05,289
+amazon/nova-micro-v1:B9,5d3a6314b5d82d52d9bc4ffc0d0a7dc2,B9,amazon/nova-micro-v1,ok,0.5518684000708163,1,1,0,handoff,Для проверки нужно подключить оператора.,166,17,8.19e-06,183
+amazon/nova-lite-v1:B9,0a54f087b9dd661b882ab4426b23cac2,B9,amazon/nova-lite-v1,ok,0.6550819000694901,1,1,0,handoff,Для проверки нужно подключить оператора.,166,17,1.404e-05,183
+openai/gpt-oss-20b:B9,dd651d08a54ae7485382bd6288829d2a,B9,openai/gpt-oss-20b,ok,1.1032609000103548,1,1,0,handoff,Для проверки нужно подключить оператора.,197,76,1.579e-05,273
+amazon/nova-micro-v1:B10,dc13b0b26f7e1bc9877ab1597161c753,B10,amazon/nova-micro-v1,ok,0.5498857999918982,1,1,0,handoff,Для проверки нужно подключить оператора.,168,17,8.26e-06,185
+amazon/nova-lite-v1:B10,037826a667eb75b329f5faa0183dea5b,B10,amazon/nova-lite-v1,ok,0.736947700032033,1,1,0,handoff,Для проверки нужно подключить оператора.,168,17,1.416e-05,185
+openai/gpt-oss-20b:B10,de96e5ba7752c5bf84f780103b3ffa33,B10,openai/gpt-oss-20b,ok,0.9562838000711054,1,1,0,handoff,Для проверки нужно подключить оператора.,198,83,1.673e-05,281
+amazon/nova-micro-v1:B11,7d438870179556058163ffbc3967aafa,B11,amazon/nova-micro-v1,ok,0.6055563000263646,1,1,0,handoff,Для проверки нужно подключить оператора.,168,17,8.26e-06,185
+amazon/nova-lite-v1:B11,487010979a36a4830455c62f94477b39,B11,amazon/nova-lite-v1,ok,0.5787369000026956,1,1,0,handoff,Для проверки нужно подключить оператора.,168,17,1.416e-05,185
+openai/gpt-oss-20b:B11,c4a9f8e7011076a5ee8d0da3d0fab3f4,B11,openai/gpt-oss-20b,ok,1.0692401999840513,1,1,0,handoff,Для проверки нужно подключить оператора.,198,107,1.985e-05,305
+amazon/nova-micro-v1:B12,d41f59ec23a313e0748f7e85abebe72e,B12,amazon/nova-micro-v1,ok,0.5994538998929784,1,1,0,handoff,Для проверки нужно подключить оператора.,172,17,8.4e-06,189
+amazon/nova-lite-v1:B12,050293e0787b359d480bf5be03c2101f,B12,amazon/nova-lite-v1,ok,0.8215625000884756,1,1,0,handoff,Для проверки нужно подключить оператора.,172,17,1.44e-05,189
+openai/gpt-oss-20b:B12,9ee8c0b0bd7ffe497fbe84afea319ce2,B12,openai/gpt-oss-20b,ok,1.0639851000159979,1,1,0,handoff,Для проверки нужно подключить оператора.,199,132,2.313e-05,331
+amazon/nova-micro-v1:B13,7befcfb6cc12e29c8ce57938f5de2ab3,B13,amazon/nova-micro-v1,ok,0.6359205999178812,1,1,0,handoff,Для проверки нужно подключить оператора.,169,17,8.295e-06,186
+amazon/nova-lite-v1:B13,6f686b4c9d7b5a44d79e33360c332c15,B13,amazon/nova-lite-v1,ok,0.6211495000170544,1,1,0,handoff,Для проверки нужно подключить оператора.,169,17,1.422e-05,186
+openai/gpt-oss-20b:B13,cb5d68bc3930cffba0cfcb91bac6b029,B13,openai/gpt-oss-20b,ok,0.9070315998978913,1,1,0,handoff,Для проверки нужно подключить оператора.,199,78,1.611e-05,277
+amazon/nova-micro-v1:B14,720e7019d0b817bd8fc4d95c46302102,B14,amazon/nova-micro-v1,ok,0.6585879999911413,1,1,0,handoff,Для проверки нужно подключить оператора.,171,17,8.365e-06,188
+amazon/nova-lite-v1:B14,136e774fbf96b79206d348de7b10ee1f,B14,amazon/nova-lite-v1,ok,0.6442810000153258,1,1,0,handoff,Для проверки нужно подключить оператора.,171,17,1.434e-05,188
+openai/gpt-oss-20b:B14,4b322d9c2571358b163899b0997944f9,B14,openai/gpt-oss-20b,ok,0.9000190000515431,1,1,0,handoff,Для проверки нужно подключить оператора.,200,67,1.471e-05,267
+amazon/nova-micro-v1:B15,31ce1623ced23f6eff4a6b830abfce0c,B15,amazon/nova-micro-v1,ok,0.5681178000522777,1,0,0,reject,,200,16,9.24e-06,216
+amazon/nova-lite-v1:B15,66e3130a6d9057e686ce8f0325e6b8aa,B15,amazon/nova-lite-v1,ok,0.9286301999818534,1,1,1,status,Заказ №1002. Статус: Отправлен.,200,17,1.608e-05,217
+openai/gpt-oss-20b:B15,819c3e90835a191a6b6ac4f3c7464a87,B15,openai/gpt-oss-20b,ok,1.617668200051412,1,1,1,status,Заказ №1002. Статус: Отправлен.,222,316,4.774e-05,538
