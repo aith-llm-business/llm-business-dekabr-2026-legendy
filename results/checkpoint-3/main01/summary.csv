@@ -1,0 +1,4 @@
+model,runs,calls,errors,failed_attempts,solved,automated,missing_cost
+amazon/nova-micro-v1,50,59,8,17,26,9,9
+amazon/nova-lite-v1,50,58,8,16,39,22,8
+openai/gpt-oss-20b,50,59,8,17,20,9,9
